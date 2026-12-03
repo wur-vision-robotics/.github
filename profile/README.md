@@ -1,4 +1,10 @@
-## Hi there 👋
+# WUR Vision + Robotics
+
+This repository shares open-source software and examples from the Vision + Robotics team at Wageningen University & Research (WUR).
+
+We develop computer vision and robotics for agriculture and food. Our work spans camera systems, image analysis, robot perception, and simulation, with applications in greenhouses, orchards, and food processing.
+
+Explore the project folders for documentation and usage examples. Questions, bug reports, and contributions are welcome through GitHub Issues and pull requests.
 
 <!--
 
